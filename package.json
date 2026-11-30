@@ -1,0 +1,21 @@
+{
+  "name": "mymail",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted visual voicemail, spam blocking and smart greetings on top of Twilio. A YouMail replacement you own.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "configure-twilio": "node --disable-warning=ExperimentalWarning scripts/configure-twilio.js",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 test/*.test.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.2"
+  }
+}
